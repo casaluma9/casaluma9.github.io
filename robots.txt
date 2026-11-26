@@ -1,0 +1,27 @@
+# Lo genera scripts/aplicar-cliente.js desde config.json: no editar a mano.
+
+# Google (páginas e imágenes de productos para Search y Merchant Center)
+User-agent: Googlebot
+User-agent: Googlebot-Image
+User-agent: AdsBot-Google
+Allow: /casaluma/
+Disallow: /casaluma/admin/
+Disallow: /casaluma/login.html
+Disallow: /casaluma/precio.html
+Disallow: /casaluma/lector.html
+Disallow: /casaluma/stock.html
+Disallow: /casaluma/cobro.html
+Disallow: /casaluma/Reportes/
+
+# Todos los demás
+User-agent: *
+Allow: /casaluma/
+Disallow: /casaluma/admin/
+Disallow: /casaluma/login.html
+Disallow: /casaluma/precio.html
+Disallow: /casaluma/lector.html
+Disallow: /casaluma/stock.html
+Disallow: /casaluma/cobro.html
+Disallow: /casaluma/Reportes/
+
+Sitemap: https://casaluma9.github.io/casaluma/sitemap.xml
